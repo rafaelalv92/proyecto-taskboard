@@ -1,0 +1,9 @@
+{
+    "name": "asus/proyecto-taskboard",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "require": {}
+}
